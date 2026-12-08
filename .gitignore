@@ -1,0 +1,21 @@
+﻿
+# --- safety (added before first push) ---
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+.venv/
+venv/
+__pycache__/
+.next/
+*.zip
+*.db
+*.sqlite
+*.log
+backend/exports/
+
